@@ -17,3 +17,5 @@ group :jekyll_plugins do
     gem 'jekyll-seo-tag'
     gem 'jekyll-figure'
 end
+
+gem "webrick", "~> 1.8"

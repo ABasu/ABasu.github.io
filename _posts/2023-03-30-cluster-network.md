@@ -24,7 +24,7 @@ The basic algorithm is quite simple. For any pair of points `(p, q)` we call an 
 
 	Initialize graph g;
 	For a pairs (p,q) in samples set S:
-	e(p,q) == True:
+	If e(p,q) == True:
 		Add nodes p and q to g;
 		Add edge p<-->q;
 	Partition network g into disjointed subnetworks;
