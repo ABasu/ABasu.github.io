@@ -4,7 +4,7 @@ title: "The Shapes of Stories, Part 1: Exploring Plot Structure with Networks"
 image: assets/2023-01-01-plot-networks-01/img000.jpg
 excerpt: "Stories impose shapes on the world. Data scientists are only the latest addition to the long tradition of intellectuals intrigued by the shapes of stories."
 categories: [networks, dataviz]
-tags: [featured]
+tags: [featured, Digital Humanities, Shakespeare]
 ---
 
 Stories impose shapes on the world. Narrative emerges out of a process of selective attention – of extracting a salient structure of events out of chaotic complexity, of choosing one path out of innumerable possible ones through the forest. From Aristotle to contemporary philosophers, literary critics and anthropologists, the identification and grouping of narrative shapes has been a problem that has continued to fascinate. Data scientists are only the latest addition to the long tradition of intellectuals intrigued by the shapes of stories. 
